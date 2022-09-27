@@ -7,7 +7,9 @@
 
 ## Contactgegevens  
 * Bedrijfsnaam: Visual thinking 
-* Voor- en achternaam contactpersoon en contactgegevens: Justus Sturkenboom ([j.p.sturkenboom@hva.nl](mailto:j.p.sturkenboom@hva.nl)) , Charley Muhren ([c.j.muhren@hva.nl](mailto:c.j.muhren@hva.nl)) 
+* Voor- en achternaam contactpersoon en contactgegevens: 
+1. Justus Sturkenboom ([j.p.sturkenboom@hva.nl](mailto:j.p.sturkenboom@hva.nl))
+2. Charley Muhren ([c.j.muhren@hva.nl](mailto:c.j.muhren@hva.nl)) 
 * Datum aanvraag: 26-09-22 
 * Datum oplevering: 14-10-22 
 
