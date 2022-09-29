@@ -1,4 +1,4 @@
-Tijdens de ontwerpfase heb ik wat schetsen gemaakt.
+Tijdens de ontwerpfase heb ik wat schetsen gemaakt op basis van de door mij gekozen user story.
 
 ### Lo-Fi schets
 ![image](https://user-images.githubusercontent.com/74552944/193129894-284f395a-f98d-4926-af3b-7ad849d033f7.png)
