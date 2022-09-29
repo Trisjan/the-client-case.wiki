@@ -1,4 +1,3 @@
-# Inhoudsopgave
 * [🧾 Debriefing](https://github.com/Trisjan/visual-thinking/wiki/Debriefing)
 * [👁 Analyse](https://github.com/Trisjan/visual-thinking/wiki/Analyseren)
 * [📝 Ontwerpen](https://github.com/Trisjan/visual-thinking/wiki/Ontwerpen)
