@@ -6,3 +6,6 @@ De user story luidt als volgt; "Als docent wil ik een prettig te navigeren overz
 
 # Debriefing
 Om aan te tonen dat de opdrachtgever en ik beiden op 1 lijn zitten heb ik een debriefing geschreven. Deze is [hier](https://github.com/Trisjan/visual-thinking/wiki/%F0%9F%A7%BE-Debriefing) te vinden.
+
+# Aangeleverde content
+Visual thinking heeft ons voorzien met een styleguide en een prototype waarvan zij graag willen dat wij deze aanhouden bij het bouwen van hun site / gedeeltes van de site.
