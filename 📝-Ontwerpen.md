@@ -11,3 +11,12 @@ Tijdens de ontwerpfase heb ik wat schetsen gemaakt op basis van de door mij geko
 ## Breakdownschets
 
 ## Wireframe
+### Desktop versie
+![wireflow-desktop1](https://user-images.githubusercontent.com/74552944/193894479-1ed3c50e-f0f9-4dee-aab2-3ab265ba067e.png)
+
+Na wat feedback over die ik kreeg van Emona heb ik hem nogmaals aangepast. Zie afbeelding hieronder voor versie 2.0
+![wireflow-desktop2](https://user-images.githubusercontent.com/74552944/193894687-887a5c30-4486-40c8-8218-1b6adb0536b7.png)
+
+### Mobiele versie
+![wireflow-mobile1](https://user-images.githubusercontent.com/74552944/193894795-e4da00b8-1021-4ee4-9ae1-b9bdd3a74f7b.png)
+
