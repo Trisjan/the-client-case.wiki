@@ -8,8 +8,6 @@ Tijdens de ontwerpfase heb ik wat schetsen gemaakt op basis van de door mij geko
 ## Hi-Fi schets
 ![image](https://user-images.githubusercontent.com/74552944/193130018-d1a8f9cf-9602-4748-859c-21f7020f73cd.png)
 
-## Breakdownschets
-
 ## Wireframe
 ### Desktop versie
 ![wireflow-desktop1](https://user-images.githubusercontent.com/74552944/193894479-1ed3c50e-f0f9-4dee-aab2-3ab265ba067e.png)
