@@ -32,10 +32,8 @@ De footer heeft een eigen element <footer> en daar heb ik de content in geschrev
 # Responsive
 De site is responsive. Dit heb ik kunnen maken doormiddel van media queries. Hierbij moet ik in de CSS duiken om hier de waardes van schermen in pixels te weergeven en als het scherm aan een bepaalde waarde voldoet krijgt het een aangepast scherm te zien die past in het scherm.
 
-![image](https://user-images.githubusercontent.com/74552944/195704453-afdfdacf-1c17-4ee1-9434-bcd52e1f4746.png)
+![image](https://user-images.githubusercontent.com/74552944/195704634-40d4b1b2-7a35-4de8-a7af-1af4f6e3e32b.png)
 
-![image](https://user-images.githubusercontent.com/74552944/195704213-3c0ec66b-b1a6-4b47-99db-7d8219261f7f.png)
+![image](https://user-images.githubusercontent.com/74552944/195704833-a23c3cd5-2ca1-40b0-bff4-68e8b8d56362.png)
 
-![image](https://user-images.githubusercontent.com/74552944/195704273-ecf61a86-5d7c-4807-8a4a-0ecd5b42c0c6.png)
-
-![image](https://user-images.githubusercontent.com/74552944/195704330-520361fe-bd3e-48d0-98d4-38edc323e20f.png)
+![image](https://user-images.githubusercontent.com/74552944/195704881-6e1fd540-ab67-4ba4-aef8-46e960b6156a.png)
