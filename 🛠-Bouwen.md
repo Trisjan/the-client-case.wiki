@@ -21,7 +21,7 @@ De werkvormen heb allemaal apart in een div gezet en daar alle content per werkv
 
 
 # Footer
-De footer heeft een eigen element <footer> en daar heb ik de content in geschreven. Daarna heb ik deze onder aan de site gepositioneerd. Eerst was deze sticky maar na een tijdje zoeken op het internet heb ik hem non stick gekregen.
+De footer heeft een eigen element <footer> en daar heb ik de content in geschreven. Daarna heb ik deze onder aan de site gepositioneerd. Eerst was deze sticky maar na een tijdje zoeken op het internet heb ik hem non stick gekregen. [Oplossing van mijn probleem](https://www.youtube.com/watch?v=J-r75L3Tflg&ab_channel=SirChogyal)
 
 ### HTML
 ![image](https://user-images.githubusercontent.com/74552944/195703833-98ce9f9e-0079-4eb7-8233-30737ef285de.png)
@@ -30,7 +30,7 @@ De footer heeft een eigen element <footer> en daar heb ik de content in geschrev
 ![image](https://user-images.githubusercontent.com/74552944/195703948-b39a6202-060f-4739-b4f6-ddca0bb8cff3.png)
 
 # Responsive
-De site is responsive. Dit heb ik kunnen maken doormiddel van media queries. Hierbij moet ik in de CSS duiken om hier de waardes van schermen in pixels te weergeven en als het scherm aan een bepaalde waarde voldoet krijgt het een aangepast scherm te zien die past in het scherm.
+De site is responsive. Dit heb ik kunnen maken doormiddel van media queries. Hierbij moet ik in de CSS duiken om hier de waardes van schermen in pixels te weergeven en als het scherm aan een bepaalde waarde voldoet krijgt het een aangepast scherm te zien die past in het scherm. [Responsive design guide](https://github.com/fdnd-task/your-tribe-responsive-design/blob/main/docs/INSTRUCTIONS.md)
 
 ![image](https://user-images.githubusercontent.com/74552944/195704634-40d4b1b2-7a35-4de8-a7af-1af4f6e3e32b.png)
 
