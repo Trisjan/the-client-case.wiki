@@ -1,1 +1,1 @@
-adwasd
+Om het testen mogelijk te maken heb ik gebruik gemaakt van een extensie op Visual Studio Code. Deze extensie heet "[Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)". Met deze extensie kan je lokaal een server hosten om je code te kunnen openen in de browser. Hierdoor kon ik na het opslaan van mijn code direct zien hoe het eruit zag. Op de browser heb ik dan gebruik gemaakt van "element inspecteren" om te kijken of de site responsive was door de schermbreedte aan te passen.
